@@ -1,5 +1,0 @@
-{
-    "thread_delay": 1.0,
-    "max_concurrent": 2,
-    "chromedriver_path": "D:\\tool\\testing\\robot\\drivers\\chromedriver.exe"
-}

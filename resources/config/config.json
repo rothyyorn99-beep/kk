@@ -1,0 +1,10 @@
+{
+    "thread_delay": 2,
+    "max_concurrent": 5,
+    "port": 9222,
+    "chrome_width": 550,
+    "chrome_hight": 550,
+    "action_delay": 5,
+    "timeout_element": 5,
+    "chromedriver_path": "D:\\project\\jmeter\\testing\\kk\\drivers\\chromedriver.exe"
+}
